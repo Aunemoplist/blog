@@ -2,7 +2,7 @@ html::before {
   content: "";
   position: fixed;
   inset: 0;
-  background: url("/img/beijing2.jpg") no-repeat center center;
+  background: url("/img/beijing.jpg") no-repeat center center;
   background-size: cover;
   filter: blur(3px);
   z-index: -1;
