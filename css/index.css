@@ -4656,12 +4656,12 @@ figure.highlight pre .javascript .function {
   content: '';
 }
 #page-header.full_page {
-  height: 320px;
+  height: 600px;
   background-attachment: fixed;
 }
 #page-header.full_page #site-info {
   position: absolute;
-  top: 200px;
+  top: 380px;
   padding: 0 10px;
   width: 100%;
 }
