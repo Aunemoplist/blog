@@ -1,0 +1,8 @@
+html {
+  background:url("beijing.jpg") no-repeat center center fixed;
+  background-size: cover;
+  filter: blur(3px);
+}
+body {
+  background: transparent;
+}
