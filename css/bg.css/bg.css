@@ -1,8 +1,13 @@
-html {
-  background:url("beijing.jpg") no-repeat center center fixed;
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url("/img/beijing.jpg") no-repeat center center;
   background-size: cover;
   filter: blur(3px);
+  z-index: -1;
 }
+
 body {
-  background: transparent;
+  background: red !important;
 }
