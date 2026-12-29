@@ -11,3 +11,9 @@ html::before {
 body {
   background: transparent;
 }
+#footer {
+  background: transparent
+}
+#footer:before  {
+  display: none
+}
