@@ -11,12 +11,3 @@ html::before {
 body {
   background: transparent;
 }
-#footer {
-  background: transparent !important;
-}
-#footer::before  {
-  display: none !important;
-}
-[data-theme='dark'] #footer::before {
-  background: transparent !important;
-}
