@@ -12,8 +12,11 @@ body {
   background: transparent;
 }
 #footer {
-  background: transparent
+  background: transparent !important;
 }
-#footer:before  {
-  display: none
+#footer::before  {
+  display: none !important;
+}
+[data-theme='dark'] #footer::before {
+  background: transparent !important;
 }
